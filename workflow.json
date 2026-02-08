@@ -1,0 +1,104 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "business_opportunity_manager",
+      "type": "Agent",
+      "label": "Business Opportunity Manager",
+      "nodeCategory": "agent",
+      "agent_id": "698836d520be1079ff146eed"
+    },
+    {
+      "id": "market_research_agent",
+      "type": "Agent",
+      "label": "Market Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69883694afc56d58e649baf8"
+    },
+    {
+      "id": "competition_analyzer_agent",
+      "type": "Agent",
+      "label": "Competition Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698836a4afc56d58e649bafb"
+    },
+    {
+      "id": "risk_assessment_agent",
+      "type": "Agent",
+      "label": "Risk Assessment Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698836c0c2c45b8de2aa04fa"
+    },
+    {
+      "id": "proposal_generator_agent",
+      "type": "Agent",
+      "label": "Proposal Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6988370620be1079ff146ef2"
+    },
+    {
+      "id": "investor_matching_agent",
+      "type": "Agent",
+      "label": "Investor Matching Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69883721afc56d58e649bafc"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "business_opportunity_manager"
+    },
+    {
+      "source": "business_opportunity_manager",
+      "target": "market_research_agent"
+    },
+    {
+      "source": "business_opportunity_manager",
+      "target": "competition_analyzer_agent"
+    },
+    {
+      "source": "business_opportunity_manager",
+      "target": "risk_assessment_agent"
+    },
+    {
+      "source": "market_research_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "competition_analyzer_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "risk_assessment_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "input_node",
+      "target": "proposal_generator_agent"
+    },
+    {
+      "source": "proposal_generator_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "input_node",
+      "target": "investor_matching_agent"
+    },
+    {
+      "source": "investor_matching_agent",
+      "target": "output_node"
+    }
+  ]
+}

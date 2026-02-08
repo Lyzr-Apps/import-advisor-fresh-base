@@ -1,0 +1,79 @@
+{
+  "workflow_created": true,
+  "creation_timestamp": "2026-02-08T00:00:00Z",
+  "agents": {
+    "business_opportunity_manager": {
+      "agent_id": "698836d520be1079ff146eed",
+      "name": "Business Opportunity Manager",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "69883694afc56d58e649baf8",
+        "698836a4afc56d58e649bafb",
+        "698836c0c2c45b8de2aa04fa"
+      ]
+    },
+    "market_research_agent": {
+      "agent_id": "69883694afc56d58e649baf8",
+      "name": "Market Research Agent",
+      "type": "sub_agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "parent_agent": "698836d520be1079ff146eed"
+    },
+    "competition_analyzer_agent": {
+      "agent_id": "698836a4afc56d58e649bafb",
+      "name": "Competition Analyzer Agent",
+      "type": "sub_agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "parent_agent": "698836d520be1079ff146eed"
+    },
+    "risk_assessment_agent": {
+      "agent_id": "698836c0c2c45b8de2aa04fa",
+      "name": "Risk Assessment Agent",
+      "type": "sub_agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "parent_agent": "698836d520be1079ff146eed",
+      "has_knowledge_base": true,
+      "rag_id": "6988368760cd1fd2d988ddcd"
+    },
+    "proposal_generator_agent": {
+      "agent_id": "6988370620be1079ff146ef2",
+      "name": "Proposal Generator Agent",
+      "type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "has_knowledge_base": true,
+      "rag_id": "6988368760cd1fd2d988ddcd"
+    },
+    "investor_matching_agent": {
+      "agent_id": "69883721afc56d58e649bafc",
+      "name": "Investor Matching Agent",
+      "type": "independent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5"
+    }
+  },
+  "knowledge_bases": {
+    "india_trade_regulatory_kb": {
+      "rag_id": "6988368760cd1fd2d988ddcd",
+      "rag_name": "indiatraderegulatorykbc7bl",
+      "description": "Regulatory guides, compliance requirements, and business templates for Indian trade sector",
+      "used_by_agents": [
+        "698836c0c2c45b8de2aa04fa",
+        "6988370620be1079ff146ef2"
+      ]
+    }
+  },
+  "agent_ids": [
+    "698836d520be1079ff146eed",
+    "69883694afc56d58e649baf8",
+    "698836a4afc56d58e649bafb",
+    "698836c0c2c45b8de2aa04fa",
+    "6988370620be1079ff146ef2",
+    "69883721afc56d58e649bafc"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "agent_name": "Competition Analyzer Agent",
+  "agent_id": "698836a4afc56d58e649bafb",
+  "agent_purpose": "competition_analysis",
+  "description": "Evaluates sector competitiveness and calculates comparative advantage scores for import sectors",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "sector_analysis": {
+        "sector_name": "string",
+        "total_import_value_usd": "number",
+        "year_over_year_growth": "string",
+        "number_of_active_importers": "number",
+        "top_source_countries": [
+          "string"
+        ],
+        "market_share_distribution": {
+          "top_5_players": "string",
+          "top_20_players": "string",
+          "remaining_players": "string"
+        }
+      },
+      "competitiveness_score": "number",
+      "player_density": "string",
+      "comparative_advantage": {
+        "india_domestic_production_capacity": "string",
+        "import_dependency_ratio": "number",
+        "price_competitiveness": "string",
+        "quality_differential": "string",
+        "technology_gap": "string",
+        "comparative_advantage_index": "number"
+      },
+      "entry_barriers": [
+        {
+          "barrier_type": "string",
+          "severity": "string",
+          "description": "string"
+        }
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "sector_analysis": {
+        "sector_name": "Electronic Components",
+        "total_import_value_usd": 45000000000,
+        "year_over_year_growth": "12%",
+        "number_of_active_importers": 2847,
+        "top_source_countries": [
+          "China",
+          "Taiwan",
+          "South Korea",
+          "Japan"
+        ],
+        "market_share_distribution": {
+          "top_5_players": "38%",
+          "top_20_players": "67%",
+          "remaining_players": "33%"
+        }
+      },
+      "competitiveness_score": 6.8,
+      "player_density": "high",
+      "comparative_advantage": {
+        "india_domestic_production_capacity": "low",
+        "import_dependency_ratio": 0.82,
+        "price_competitiveness": "moderate",
+        "quality_differential": "significant_gap_favoring_imports",
+        "technology_gap": "high",
+        "comparative_advantage_index": 1.45
+      },
+      "entry_barriers": [
+        {
+          "barrier_type": "Capital Requirements",
+          "severity": "high",
+          "description": "Minimum investment of $500K-2M required for viable import operations"
+        },
+        {
+          "barrier_type": "Regulatory Compliance",
+          "severity": "medium",
+          "description": "BIS certifications, quality standards, and customs procedures"
+        },
+        {
+          "barrier_type": "Established Relationships",
+          "severity": "high",
+          "description": "Existing players have strong supplier and distributor networks"
+        },
+        {
+          "barrier_type": "Working Capital",
+          "severity": "medium",
+          "description": "60-90 day payment cycles require substantial working capital"
+        }
+      ],
+      "recommendations": [
+        "Consider niche specialization in emerging sub-segments like IoT sensors or automotive-grade components",
+        "Focus on tier-2 and tier-3 cities where competition is lower",
+        "Establish direct manufacturer relationships to improve margins",
+        "Leverage digital distribution channels to reduce infrastructure costs",
+        "Consider value-added services like technical support and customization to differentiate"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Competition Analyzer Agent",
+      "timestamp": "2025-01-13T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T07:09:40.263816",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "sector_analysis": {
+        "sector_name": "Electronic Components",
+        "total_import_value_usd": 45000000000,
+        "year_over_year_growth": "12%",
+        "number_of_active_importers": 2847,
+        "top_source_countries": [
+          "China",
+          "Taiwan",
+          "South Korea",
+          "Japan"
+        ],
+        "market_share_distribution": {
+          "top_5_players": "38%",
+          "top_20_players": "67%",
+          "remaining_players": "33%"
+        }
+      },
+      "competitiveness_score": 6.8,
+      "player_density": "high",
+      "comparative_advantage": {
+        "india_domestic_production_capacity": "low",
+        "import_dependency_ratio": 0.82,
+        "price_competitiveness": "moderate",
+        "quality_differential": "significant_gap_favoring_imports",
+        "technology_gap": "high",
+        "comparative_advantage_index": 1.45
+      },
+      "entry_barriers": [
+        {
+          "barrier_type": "Capital Requirements",
+          "severity": "high",
+          "description": "Minimum investment of $500K-2M required for viable import operations"
+        },
+        {
+          "barrier_type": "Regulatory Compliance",
+          "severity": "medium",
+          "description": "BIS certifications, quality standards, and customs procedures"
+        },
+        {
+          "barrier_type": "Established Relationships",
+          "severity": "high",
+          "description": "Existing players have strong supplier and distributor networks"
+        },
+        {
+          "barrier_type": "Working Capital",
+          "severity": "medium",
+          "description": "60-90 day payment cycles require substantial working capital"
+        }
+      ],
+      "recommendations": [
+        "Consider niche specialization in emerging sub-segments like IoT sensors or automotive-grade components",
+        "Focus on tier-2 and tier-3 cities where competition is lower",
+        "Establish direct manufacturer relationships to improve margins",
+        "Leverage digital distribution channels to reduce infrastructure costs",
+        "Consider value-added services like technical support and customization to differentiate"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Competition Analyzer Agent",
+      "timestamp": "2025-01-13T10:30:00Z"
+    }
+  }
+}

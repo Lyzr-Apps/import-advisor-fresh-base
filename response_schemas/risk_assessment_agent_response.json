@@ -1,0 +1,88 @@
+{
+  "agent_name": "Risk Assessment Agent",
+  "agent_id": "698836c0c2c45b8de2aa04fa",
+  "agent_purpose": "risk_assessment",
+  "description": "Analyzes entry barriers, regulatory requirements, and investment thresholds for import sectors",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "entry_barriers": [
+        "string"
+      ],
+      "regulatory_requirements": [
+        "string"
+      ],
+      "investment_threshold": "string",
+      "time_to_market": "string",
+      "risk_level": "string",
+      "mitigation_strategies": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "entry_barriers": [
+        "High competition from established importers and local distributors",
+        "Requirement for sector-specific import licenses and registrations",
+        "Complex customs procedures and documentation requirements"
+      ],
+      "regulatory_requirements": [
+        "Obtain an Import Export Code (IEC) from DGFT",
+        "Adhere to BIS and FSSAI standards for certain product categories",
+        "Compliance with Goods and Services Tax (GST) regulations",
+        "Fulfillment of labelling and packaging norms as per Indian Law"
+      ],
+      "investment_threshold": "INR 20 lakhs to INR 50 lakhs (may vary depending on sector and product volume)",
+      "time_to_market": "3-6 months (including licensing, registration, and logistics setup)",
+      "risk_level": "medium",
+      "mitigation_strategies": [
+        "Engage experienced customs agents to navigate documentation and compliance efficiently",
+        "Conduct market research to identify niche opportunities and avoid oversupplied sectors",
+        "Establish robust supply chain partnerships to reduce freight and clearance delays",
+        "Maintain regular compliance audits to mitigate regulatory and financial risks"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Risk Assessment Agent",
+      "timestamp": "2024-06-13T15:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T07:10:01.096911",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "entry_barriers": [
+        "High competition from established importers and local distributors",
+        "Requirement for sector-specific import licenses and registrations",
+        "Complex customs procedures and documentation requirements"
+      ],
+      "regulatory_requirements": [
+        "Obtain an Import Export Code (IEC) from DGFT",
+        "Adhere to BIS and FSSAI standards for certain product categories",
+        "Compliance with Goods and Services Tax (GST) regulations",
+        "Fulfillment of labelling and packaging norms as per Indian Law"
+      ],
+      "investment_threshold": "INR 20 lakhs to INR 50 lakhs (may vary depending on sector and product volume)",
+      "time_to_market": "3-6 months (including licensing, registration, and logistics setup)",
+      "risk_level": "medium",
+      "mitigation_strategies": [
+        "Engage experienced customs agents to navigate documentation and compliance efficiently",
+        "Conduct market research to identify niche opportunities and avoid oversupplied sectors",
+        "Establish robust supply chain partnerships to reduce freight and clearance delays",
+        "Maintain regular compliance audits to mitigate regulatory and financial risks"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Risk Assessment Agent",
+      "timestamp": "2024-06-13T15:30:00Z"
+    }
+  }
+}

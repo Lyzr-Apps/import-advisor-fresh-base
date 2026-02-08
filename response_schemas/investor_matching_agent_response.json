@@ -1,0 +1,240 @@
+{
+  "agent_name": "Investor Matching Agent",
+  "agent_id": "69883721afc56d58e649bafc",
+  "agent_purpose": "investor_matching",
+  "description": "Identifies compatible investor-entrepreneur matches based on preferences and compatibility scores",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "matches": [
+        {
+          "investor_id": "string",
+          "entrepreneur_id": "string",
+          "compatibility_score": "number",
+          "match_factors": [
+            "string"
+          ],
+          "recommendation_rationale": "string"
+        }
+      ],
+      "top_matches": [
+        {
+          "match_id": "string",
+          "score": "number",
+          "priority": "string",
+          "reason": "string"
+        }
+      ],
+      "notifications": [
+        {
+          "recipient": "string",
+          "message": "string",
+          "action_required": "string"
+        }
+      ],
+      "next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "total_matches_found": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "matches": [
+        {
+          "investor_id": "INV_2024_001",
+          "entrepreneur_id": "ENT_2024_045",
+          "compatibility_score": 0.87,
+          "match_factors": [
+            "Sector alignment: Electronics & Technology imports",
+            "Investment range match: \u20b950-75 lakhs requested vs \u20b940-80 lakhs investor capacity",
+            "Geographic preference: Both focused on Mumbai-Pune corridor",
+            "Risk tolerance: Moderate growth stage aligns with investor profile",
+            "Experience level: Entrepreneur has 5+ years in sector matching investor preference"
+          ],
+          "recommendation_rationale": "Strong alignment between investor's focus on technology imports and entrepreneur's established electronics import business. The entrepreneur has existing supplier relationships in Taiwan and South Korea, matching the investor's preference for Asian market exposure. Financial projections show 35% YoY growth potential, which fits the investor's moderate-high return expectations."
+        },
+        {
+          "investor_id": "INV_2024_001",
+          "entrepreneur_id": "ENT_2024_067",
+          "compatibility_score": 0.79,
+          "match_factors": [
+            "Sector alignment: Sustainable products & Green technology",
+            "Investment size: \u20b960 lakhs requested within investor range",
+            "ESG focus: Strong sustainability credentials match investor values",
+            "Market opportunity: Untapped niche in eco-friendly home products",
+            "Scalability: Clear expansion roadmap across tier-2 cities"
+          ],
+          "recommendation_rationale": "Emerging opportunity in sustainable imports sector. Entrepreneur demonstrates strong market research and has secured preliminary agreements with European suppliers. While slightly higher risk due to newer market segment, the ESG alignment and first-mover advantage present compelling upside potential."
+        },
+        {
+          "investor_id": "INV_2024_002",
+          "entrepreneur_id": "ENT_2024_023",
+          "compatibility_score": 0.92,
+          "match_factors": [
+            "Sector perfect match: Medical equipment imports",
+            "Investment alignment: \u20b91.2 crore requested vs \u20b91-1.5 crore investor capacity",
+            "Regulatory expertise: Entrepreneur has CDSCO certification experience",
+            "Geographic focus: Pan-India distribution network established",
+            "Track record: 8 years in healthcare sector with proven import licenses"
+          ],
+          "recommendation_rationale": "Exceptional match for investor specializing in healthcare sector. Entrepreneur has established relationships with FDA-approved manufacturers in Germany and Israel. Current MoUs with 15 hospital chains provide immediate revenue potential. Regulatory compliance infrastructure already in place, reducing entry barriers and timeline to market."
+        }
+      ],
+      "top_matches": [
+        {
+          "match_id": "MATCH_001_023",
+          "score": 0.92,
+          "priority": "High",
+          "reason": "Healthcare sector specialist with proven track record"
+        },
+        {
+          "match_id": "MATCH_001_045",
+          "score": 0.87,
+          "priority": "High",
+          "reason": "Technology imports with strong Asian supplier network"
+        },
+        {
+          "match_id": "MATCH_001_067",
+          "score": 0.79,
+          "priority": "Medium",
+          "reason": "Emerging sustainable products opportunity"
+        }
+      ],
+      "notifications": [
+        {
+          "recipient": "INV_2024_001",
+          "message": "3 new compatible entrepreneur matches found based on your investment criteria",
+          "action_required": "Review profiles and indicate interest level"
+        },
+        {
+          "recipient": "ENT_2024_045",
+          "message": "Your business proposal has matched with 2 interested investors in the electronics sector",
+          "action_required": "Prepare detailed pitch deck for investor meetings"
+        },
+        {
+          "recipient": "INV_2024_002",
+          "message": "High-compatibility match (92%) found with experienced medical equipment importer",
+          "action_required": "Schedule introductory call within 7 days"
+        }
+      ],
+      "next_steps": [
+        "Investor review: Shortlisted investors should review detailed entrepreneur profiles",
+        "Interest confirmation: Both parties confirm mutual interest to proceed",
+        "Information exchange: Share NDAs and detailed business plans",
+        "Initial meeting: Schedule video/in-person introduction",
+        "Due diligence: Conduct financial and operational assessment",
+        "Term sheet negotiation: Discuss investment terms and conditions"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Investor Matching Agent",
+      "timestamp": "2025-01-10T08:30:00+05:30",
+      "total_matches_found": 3
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T07:11:58.018490",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "matches": [
+        {
+          "investor_id": "INV_2024_001",
+          "entrepreneur_id": "ENT_2024_045",
+          "compatibility_score": 0.87,
+          "match_factors": [
+            "Sector alignment: Electronics & Technology imports",
+            "Investment range match: \u20b950-75 lakhs requested vs \u20b940-80 lakhs investor capacity",
+            "Geographic preference: Both focused on Mumbai-Pune corridor",
+            "Risk tolerance: Moderate growth stage aligns with investor profile",
+            "Experience level: Entrepreneur has 5+ years in sector matching investor preference"
+          ],
+          "recommendation_rationale": "Strong alignment between investor's focus on technology imports and entrepreneur's established electronics import business. The entrepreneur has existing supplier relationships in Taiwan and South Korea, matching the investor's preference for Asian market exposure. Financial projections show 35% YoY growth potential, which fits the investor's moderate-high return expectations."
+        },
+        {
+          "investor_id": "INV_2024_001",
+          "entrepreneur_id": "ENT_2024_067",
+          "compatibility_score": 0.79,
+          "match_factors": [
+            "Sector alignment: Sustainable products & Green technology",
+            "Investment size: \u20b960 lakhs requested within investor range",
+            "ESG focus: Strong sustainability credentials match investor values",
+            "Market opportunity: Untapped niche in eco-friendly home products",
+            "Scalability: Clear expansion roadmap across tier-2 cities"
+          ],
+          "recommendation_rationale": "Emerging opportunity in sustainable imports sector. Entrepreneur demonstrates strong market research and has secured preliminary agreements with European suppliers. While slightly higher risk due to newer market segment, the ESG alignment and first-mover advantage present compelling upside potential."
+        },
+        {
+          "investor_id": "INV_2024_002",
+          "entrepreneur_id": "ENT_2024_023",
+          "compatibility_score": 0.92,
+          "match_factors": [
+            "Sector perfect match: Medical equipment imports",
+            "Investment alignment: \u20b91.2 crore requested vs \u20b91-1.5 crore investor capacity",
+            "Regulatory expertise: Entrepreneur has CDSCO certification experience",
+            "Geographic focus: Pan-India distribution network established",
+            "Track record: 8 years in healthcare sector with proven import licenses"
+          ],
+          "recommendation_rationale": "Exceptional match for investor specializing in healthcare sector. Entrepreneur has established relationships with FDA-approved manufacturers in Germany and Israel. Current MoUs with 15 hospital chains provide immediate revenue potential. Regulatory compliance infrastructure already in place, reducing entry barriers and timeline to market."
+        }
+      ],
+      "top_matches": [
+        {
+          "match_id": "MATCH_001_023",
+          "score": 0.92,
+          "priority": "High",
+          "reason": "Healthcare sector specialist with proven track record"
+        },
+        {
+          "match_id": "MATCH_001_045",
+          "score": 0.87,
+          "priority": "High",
+          "reason": "Technology imports with strong Asian supplier network"
+        },
+        {
+          "match_id": "MATCH_001_067",
+          "score": 0.79,
+          "priority": "Medium",
+          "reason": "Emerging sustainable products opportunity"
+        }
+      ],
+      "notifications": [
+        {
+          "recipient": "INV_2024_001",
+          "message": "3 new compatible entrepreneur matches found based on your investment criteria",
+          "action_required": "Review profiles and indicate interest level"
+        },
+        {
+          "recipient": "ENT_2024_045",
+          "message": "Your business proposal has matched with 2 interested investors in the electronics sector",
+          "action_required": "Prepare detailed pitch deck for investor meetings"
+        },
+        {
+          "recipient": "INV_2024_002",
+          "message": "High-compatibility match (92%) found with experienced medical equipment importer",
+          "action_required": "Schedule introductory call within 7 days"
+        }
+      ],
+      "next_steps": [
+        "Investor review: Shortlisted investors should review detailed entrepreneur profiles",
+        "Interest confirmation: Both parties confirm mutual interest to proceed",
+        "Information exchange: Share NDAs and detailed business plans",
+        "Initial meeting: Schedule video/in-person introduction",
+        "Due diligence: Conduct financial and operational assessment",
+        "Term sheet negotiation: Discuss investment terms and conditions"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Investor Matching Agent",
+      "timestamp": "2025-01-10T08:30:00+05:30",
+      "total_matches_found": 3
+    }
+  }
+}

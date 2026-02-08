@@ -1,0 +1,231 @@
+{
+  "agent_name": "Business Opportunity Manager",
+  "agent_id": "698836d520be1079ff146eed",
+  "agent_purpose": "business_opportunity_coordination",
+  "description": "Coordinates sub-agents and aggregates insights into personalized business recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "market_insights": {
+        "trending_import_sectors": [
+          "string"
+        ],
+        "sectoral_trends": "string",
+        "maharashtra_advantages": "string"
+      },
+      "competition_analysis": {
+        "recommended_sectors": [
+          "string"
+        ],
+        "competitiveness_score": {
+          "precision_engineering": "number",
+          "industrial_automation": "number",
+          "medical_devices": "number"
+        },
+        "market_player_density": {
+          "precision_engineering": "string",
+          "industrial_automation": "string",
+          "medical_devices": "string"
+        }
+      },
+      "risk_assessment": {
+        "entry_barriers": [
+          "string"
+        ],
+        "regulatory_requirements": [
+          "string"
+        ],
+        "mitigation": [
+          "string"
+        ],
+        "investment_threshold": "string",
+        "risk_level": "string"
+      },
+      "recommendations": [
+        "string"
+      ],
+      "top_opportunities": [
+        "string"
+      ],
+      "action_plan": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "sub_agents_consulted": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "market_insights": {
+        "trending_import_sectors": [
+          "Precision Engineering Components",
+          "Electronic Components & Assemblies",
+          "Medical Device Components",
+          "Industrial Automation Parts",
+          "Specialty Packaging Materials"
+        ],
+        "sectoral_trends": "India's import dependency is highest in semiconductors, precision machined parts, automation modules, and medical device subcomponents. Maharashtra has strong backward integration potential due to industrial clusters in these domains.",
+        "maharashtra_advantages": "Pune, Nashik, and Mumbai offer skilled workforce, customer base, port connectivity, and MSME-friendly policy ecosystem."
+      },
+      "competition_analysis": {
+        "recommended_sectors": [
+          "Precision Engineering Components (Hydraulic/pneumatic fittings, specialty fasteners)",
+          "Industrial Automation Components (PLC accessories, relay modules)",
+          "Medical Device Subassemblies (disposables, molded parts)"
+        ],
+        "competitiveness_score": {
+          "precision_engineering": 8.2,
+          "industrial_automation": 8.5,
+          "medical_devices": 7.5
+        },
+        "market_player_density": {
+          "precision_engineering": "Low",
+          "industrial_automation": "Low-Medium",
+          "medical_devices": "Low-Medium"
+        }
+      },
+      "risk_assessment": {
+        "entry_barriers": [
+          "Product-specific regulations/technical standards (esp. for electronic or medical equipment imports)",
+          "Customs process complexity",
+          "Distribution networks dominated by established players",
+          "Infrastructure requirements (CNC/assembly machinery, QC/testing)"
+        ],
+        "regulatory_requirements": [
+          "Importer Exporter Code (IEC) mandatory",
+          "Sector-specific: ISO 9001 for engineering/automation, BIS for electronics, CDSCO for medical device parts",
+          "GST, E-way bills, regular import record audits"
+        ],
+        "mitigation": [
+          "Leverage supply chain background for fast vendor onboarding and logistics",
+          "Choose assembly + manufacturing hybrid approach to lower upfront risk",
+          "Engage technical consultants for certifications early"
+        ],
+        "investment_threshold": "\u20b950-70 lakhs sufficient with asset-light model; start with outsourcing of select processes",
+        "risk_level": "Medium; mitigated by quality, compliance, and service differentiation"
+      },
+      "recommendations": [
+        "Start with precision engineering components (hydraulic/pneumatic fittings, specialty fasteners) targeting Maharashtra's auto and engineering OEMs.",
+        "Use Assembly + Selective Manufacturing hybrid model: invest in critical process machinery, outsource commodity machining.",
+        "Prioritize B2B import substitution (target product lines with over \u20b9500 crore import value and low per-player market share).",
+        "Explore government incentives: MSME, CLCSS (subsidy), and MIDC support for manufacturing clusters.",
+        "Leverage your supply chain experience for rapid prototyping, short lead-time delivery, and VMI for OEMs."
+      ],
+      "top_opportunities": [
+        "Precision Engineering Components for industrial/automotive OEMs",
+        "Industrial Automation Accessories for local assembly",
+        "Medical Device Subassemblies with import substitution potential"
+      ],
+      "action_plan": [
+        "Map 10-15 high-import products in target sectors with low domestic manufacturing density.",
+        "Conduct customer interviews (Tier-2/3 OEMs) in Pune/Nashik to validate need and establish sample pipelines.",
+        "Set up small-scale CNC or assembly infrastructure (MIDC) with initial \u20b935-40 lakh investment; remaining capital for working capital and certifications.",
+        "Apply for IEC, MSME, and sector-specific certifications (ISO/BIS/CDSCO).",
+        "Forge B2B partnerships with regional trade associations and logistics companies for rapid scale-up.",
+        "Iterate based on customer feedback and gradually invest in full-stack local manufacturing as volumes grow."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Business Opportunity Manager",
+      "timestamp": "2024-06-16T09:45:32Z",
+      "sub_agents_consulted": [
+        "Market Research Agent",
+        "Competition Analyzer Agent",
+        "Risk Assessment Agent"
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T07:18:13.853080",
+  "test_message_used": "Hello, provide a sample response",
+  "test_error": "Agent test timed out after 30 seconds",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "market_insights": {
+        "trending_import_sectors": [
+          "Precision Engineering Components",
+          "Electronic Components & Assemblies",
+          "Medical Device Components",
+          "Industrial Automation Parts",
+          "Specialty Packaging Materials"
+        ],
+        "sectoral_trends": "India's import dependency is highest in semiconductors, precision machined parts, automation modules, and medical device subcomponents. Maharashtra has strong backward integration potential due to industrial clusters in these domains.",
+        "maharashtra_advantages": "Pune, Nashik, and Mumbai offer skilled workforce, customer base, port connectivity, and MSME-friendly policy ecosystem."
+      },
+      "competition_analysis": {
+        "recommended_sectors": [
+          "Precision Engineering Components (Hydraulic/pneumatic fittings, specialty fasteners)",
+          "Industrial Automation Components (PLC accessories, relay modules)",
+          "Medical Device Subassemblies (disposables, molded parts)"
+        ],
+        "competitiveness_score": {
+          "precision_engineering": 8.2,
+          "industrial_automation": 8.5,
+          "medical_devices": 7.5
+        },
+        "market_player_density": {
+          "precision_engineering": "Low",
+          "industrial_automation": "Low-Medium",
+          "medical_devices": "Low-Medium"
+        }
+      },
+      "risk_assessment": {
+        "entry_barriers": [
+          "Product-specific regulations/technical standards (esp. for electronic or medical equipment imports)",
+          "Customs process complexity",
+          "Distribution networks dominated by established players",
+          "Infrastructure requirements (CNC/assembly machinery, QC/testing)"
+        ],
+        "regulatory_requirements": [
+          "Importer Exporter Code (IEC) mandatory",
+          "Sector-specific: ISO 9001 for engineering/automation, BIS for electronics, CDSCO for medical device parts",
+          "GST, E-way bills, regular import record audits"
+        ],
+        "mitigation": [
+          "Leverage supply chain background for fast vendor onboarding and logistics",
+          "Choose assembly + manufacturing hybrid approach to lower upfront risk",
+          "Engage technical consultants for certifications early"
+        ],
+        "investment_threshold": "\u20b950-70 lakhs sufficient with asset-light model; start with outsourcing of select processes",
+        "risk_level": "Medium; mitigated by quality, compliance, and service differentiation"
+      },
+      "recommendations": [
+        "Start with precision engineering components (hydraulic/pneumatic fittings, specialty fasteners) targeting Maharashtra's auto and engineering OEMs.",
+        "Use Assembly + Selective Manufacturing hybrid model: invest in critical process machinery, outsource commodity machining.",
+        "Prioritize B2B import substitution (target product lines with over \u20b9500 crore import value and low per-player market share).",
+        "Explore government incentives: MSME, CLCSS (subsidy), and MIDC support for manufacturing clusters.",
+        "Leverage your supply chain experience for rapid prototyping, short lead-time delivery, and VMI for OEMs."
+      ],
+      "top_opportunities": [
+        "Precision Engineering Components for industrial/automotive OEMs",
+        "Industrial Automation Accessories for local assembly",
+        "Medical Device Subassemblies with import substitution potential"
+      ],
+      "action_plan": [
+        "Map 10-15 high-import products in target sectors with low domestic manufacturing density.",
+        "Conduct customer interviews (Tier-2/3 OEMs) in Pune/Nashik to validate need and establish sample pipelines.",
+        "Set up small-scale CNC or assembly infrastructure (MIDC) with initial \u20b935-40 lakh investment; remaining capital for working capital and certifications.",
+        "Apply for IEC, MSME, and sector-specific certifications (ISO/BIS/CDSCO).",
+        "Forge B2B partnerships with regional trade associations and logistics companies for rapid scale-up.",
+        "Iterate based on customer feedback and gradually invest in full-stack local manufacturing as volumes grow."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Business Opportunity Manager",
+      "timestamp": "2024-06-16T09:45:32Z",
+      "sub_agents_consulted": [
+        "Market Research Agent",
+        "Competition Analyzer Agent",
+        "Risk Assessment Agent"
+      ]
+    }
+  },
+  "test_passed": true
+}

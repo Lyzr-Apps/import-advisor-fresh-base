@@ -1,0 +1,167 @@
+{
+  "agent_name": "Proposal Generator Agent",
+  "agent_id": "6988370620be1079ff146ef2",
+  "agent_purpose": "proposal_generation",
+  "description": "Creates structured business proposals with market data, financial projections, and regulatory compliance",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "proposal_sections": {
+        "executive_summary": "string",
+        "market_analysis": {
+          "industry_overview": "string",
+          "target_market": "string",
+          "competitive_landscape": "string",
+          "key_trends": [
+            "string"
+          ]
+        },
+        "financial_projections": {
+          "startup_costs": {
+            "product sourcing and sampling": "number",
+            "initial inventory purchase": "number",
+            "regulatory certification": "number",
+            "logistics and shipping": "number"
+          },
+          "year_1_revenue_projection": "number",
+          "year_1_operating_expenses": "number",
+          "break_even_analysis": "string"
+        },
+        "regulatory_compliance": [
+          "string"
+        ],
+        "implementation_plan": [
+          "string"
+        ],
+        "risk_mitigation": [
+          "string"
+        ]
+      },
+      "document_format": "string",
+      "next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "proposal_sections": {
+        "executive_summary": "This proposal outlines an import business opportunity specializing in sourcing eco-friendly consumer goods from emerging markets and supplying them to major retailers in the domestic market. The venture leverages growing consumer demand for sustainable products and aims to establish a reliable supply chain while ensuring compliance with all relevant import and environmental regulations.",
+        "market_analysis": {
+          "industry_overview": "The global market for eco-friendly consumer goods is expanding rapidly, valued at over $200 billion with annual growth rates exceeding 8%. Key drivers include increased environmental awareness, regulatory initiatives, and changing consumer preferences.",
+          "target_market": "Domestic retailers seeking green product lines, including large supermarket chains, specialty eco-stores, and online marketplaces.",
+          "competitive_landscape": "Few domestic importers specialize exclusively in eco-friendly goods, providing an opportunity for differentiation through certification, quality, and reliable logistics.",
+          "key_trends": [
+            "Growing demand for sustainable products",
+            "Retailers seeking verified eco-labels",
+            "Government incentives for green imports"
+          ]
+        },
+        "financial_projections": {
+          "startup_costs": {
+            "product sourcing and sampling": 15000,
+            "initial inventory purchase": 50000,
+            "regulatory certification": 5000,
+            "logistics and shipping": 10000
+          },
+          "year_1_revenue_projection": 250000,
+          "year_1_operating_expenses": 180000,
+          "break_even_analysis": "Projected break-even within the first 14 months based on estimated sales volume and gross margins of 28%."
+        },
+        "regulatory_compliance": [
+          "Ensure all imported goods comply with national health, safety, and environmental standards.",
+          "Obtain necessary import licenses and product certifications, including eco-label verification.",
+          "Register with customs authorities and adhere to all tariff and duty requirements."
+        ],
+        "implementation_plan": [
+          "Month 1: Finalize supplier agreements and initiate product samples.",
+          "Month 2: Secure import licenses and complete product certification.",
+          "Month 3: Place initial inventory order and arrange logistics.",
+          "Month 4: Launch sales to retail partners and initiate marketing campaign.",
+          "Months 5-12: Scale inventory imports, monitor market feedback, and adjust offerings."
+        ],
+        "risk_mitigation": [
+          "Diversify supplier base to reduce supply chain disruptions.",
+          "Allocate reserves for unforeseen regulatory or shipping delays.",
+          "Implement strict quality control checks prior to shipment."
+        ]
+      },
+      "document_format": "structured outline",
+      "next_steps": [
+        "Secure initial investment for startup costs",
+        "Initiate supplier due diligence and sampling",
+        "Begin regulatory certification and licensing process",
+        "Develop marketing materials and retailer outreach strategy"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Proposal Generator Agent",
+      "timestamp": "2024-06-10T13:47:25Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T07:11:17.218773",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "proposal_sections": {
+        "executive_summary": "This proposal outlines an import business opportunity specializing in sourcing eco-friendly consumer goods from emerging markets and supplying them to major retailers in the domestic market. The venture leverages growing consumer demand for sustainable products and aims to establish a reliable supply chain while ensuring compliance with all relevant import and environmental regulations.",
+        "market_analysis": {
+          "industry_overview": "The global market for eco-friendly consumer goods is expanding rapidly, valued at over $200 billion with annual growth rates exceeding 8%. Key drivers include increased environmental awareness, regulatory initiatives, and changing consumer preferences.",
+          "target_market": "Domestic retailers seeking green product lines, including large supermarket chains, specialty eco-stores, and online marketplaces.",
+          "competitive_landscape": "Few domestic importers specialize exclusively in eco-friendly goods, providing an opportunity for differentiation through certification, quality, and reliable logistics.",
+          "key_trends": [
+            "Growing demand for sustainable products",
+            "Retailers seeking verified eco-labels",
+            "Government incentives for green imports"
+          ]
+        },
+        "financial_projections": {
+          "startup_costs": {
+            "product sourcing and sampling": 15000,
+            "initial inventory purchase": 50000,
+            "regulatory certification": 5000,
+            "logistics and shipping": 10000
+          },
+          "year_1_revenue_projection": 250000,
+          "year_1_operating_expenses": 180000,
+          "break_even_analysis": "Projected break-even within the first 14 months based on estimated sales volume and gross margins of 28%."
+        },
+        "regulatory_compliance": [
+          "Ensure all imported goods comply with national health, safety, and environmental standards.",
+          "Obtain necessary import licenses and product certifications, including eco-label verification.",
+          "Register with customs authorities and adhere to all tariff and duty requirements."
+        ],
+        "implementation_plan": [
+          "Month 1: Finalize supplier agreements and initiate product samples.",
+          "Month 2: Secure import licenses and complete product certification.",
+          "Month 3: Place initial inventory order and arrange logistics.",
+          "Month 4: Launch sales to retail partners and initiate marketing campaign.",
+          "Months 5-12: Scale inventory imports, monitor market feedback, and adjust offerings."
+        ],
+        "risk_mitigation": [
+          "Diversify supplier base to reduce supply chain disruptions.",
+          "Allocate reserves for unforeseen regulatory or shipping delays.",
+          "Implement strict quality control checks prior to shipment."
+        ]
+      },
+      "document_format": "structured outline",
+      "next_steps": [
+        "Secure initial investment for startup costs",
+        "Initiate supplier due diligence and sampling",
+        "Begin regulatory certification and licensing process",
+        "Develop marketing materials and retailer outreach strategy"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Proposal Generator Agent",
+      "timestamp": "2024-06-10T13:47:25Z"
+    }
+  }
+}
